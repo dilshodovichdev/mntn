@@ -1,0 +1,255 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #5a6b7b 0%, #7a8b9b 50%, #9abbbb 100%);
+    min-height: 100vh;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 80px;
+}
+
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.account {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 0 80px;
+    position: relative;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('imgs/фон.png');
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: 0;
+}
+
+.hero::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 60%;
+    background-image: url('imgs/земля.png');
+    background-position: bottom center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: 1;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 700px;
+    position: relative;
+    z-index: 10;
+}
+
+.guide-title {
+    font-size: 14px;
+    font-weight: 400;
+    color: #d4af37;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.guide-title::before {
+    content: '';
+    width: 50px;
+    height: 1px;
+    background-color: #d4af37;
+}
+
+.main-title {
+    font-size: 64px;
+    font-weight: 400;
+    line-height: 1.1;
+    color: white;
+}
+
+.content-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 100px 80px;
+    gap: 80px;
+    max-width: 1400px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.section-text {
+    flex: 1;
+    position: relative;
+}
+
+.section-number {
+    position: absolute;
+    top: -60px;
+    left: -20px;
+    font-size: 120px;
+    font-weight: bold;
+    color: rgba(255,255,255,0.1);
+    z-index: 0;
+}
+
+.section-subtitle {
+    font-size: 12px;
+    color: #d4af37;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.section-subtitle::before {
+    content: '';
+    width: 50px;
+    height: 1px;
+    background-color: #d4af37;
+}
+
+.section-title {
+    font-size: 42px;
+    font-weight: 400;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.section-desc {
+    font-size: 14px;
+    line-height: 1.8;
+    color: rgba(255,255,255,0.8);
+    margin-bottom: 20px;
+}
+
+.read-more {
+    color: #d4af37;
+    text-decoration: none;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.section-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.section-image img {
+    width: 100%;
+    max-width: 400px;
+    height: 500px;
+    object-fit: cover;
+}
+
+.section-02 .section-number {
+    right: 0;
+    left: auto;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 60px 80px;
+    background: #0f1f2e;
+    margin-top: 50px;
+}
+
+.footer-left {
+    max-width: 300px;
+}
+
+.footer-tagline {
+    font-size: 14px;
+    color: rgba(255,255,255,0.6);
+    margin: 15px 0;
+    line-height: 1.6;
+}
+
+.copyright {
+    font-size: 12px;
+    color: rgba(255,255,255,0.4);
+    margin-top: 30px;
+}
+
+.footer-col h4 {
+    font-size: 14px;
+    color: #d4af37;
+    margin-bottom: 20px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col li {
+    margin-bottom: 12px;
+}
+
+.footer-col a {
+    color: rgba(255,255,255,0.7);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-col a:hover {
+    color: white;
+}
